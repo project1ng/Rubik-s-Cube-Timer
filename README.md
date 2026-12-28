@@ -1,4 +1,4 @@
-# Rubik-s-Cube-Time
+# Rubik-s-Cube-Timer
 Project No.1
 
 Status: In progress
